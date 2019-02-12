@@ -34,7 +34,7 @@
 ***
 
 ### Lokation & Tidspunkt:
-Ø27 - 508 - 2 08:15 - 12:00
+Ø22 - 508 - 1
 
 ### Forberedelse:
 
