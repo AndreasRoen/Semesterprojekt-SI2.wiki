@@ -79,6 +79,7 @@ Næste vejledningsmøde er den 26/ 2 klokken 9.15
 ### Aktiviteter frem til næste møde 
 Projektgrundlag afleveres
 
+Skriv alle links i bruger i projektet ud på Git Readme, så det kan findes et sted af alle der er tilknyttet projektet. 
 
 Use cases skal skrives ud
 
