@@ -52,21 +52,22 @@ Tag spørgsmål omkring interview osv med til mødet i uge 10.
 
 
 
-Opdelingen af projektet, i forhold til bruger rettigheder
+## Opdelingen af projektet, i forhold til bruger rettigheder
 
-3 delt rettighedssystem
+3 delt rettighedssystem Det blev snakket om at gruppen skal se på hvordan man bygger et delt rettighedssystem op, da det vil være en smart måde at give rettigheder til de forskellige brugere istedet for at binde rettighederne op på den enkelte bruger (Da en bruger kommmer og går). Derved vil det efter implementering være nemt at finde rundt i rettighederne og hvem der har hvilke. Det er derudover en god fordeling af rettigheder også en mulighed for nemt at tilgå de forskellige funktioner da man kan åbne for bruger x igennem systemet således de har adgang til fx dagbogen men ikke patientjournalen. 
 
-Hvis man bliver i tvivl om hvad der er af arbejdsopgaver / rettigheder i et system arbejdes videre og beskrives for hvorfor valget var taget.
+Definer brugen så han får rettigheder - Brugeren er hooket op på en afdeling som også har nogle rettigheder - Rettighederne åbner op for givne funktioner. 
 
-Det primære fokus er rettighedssystemet 
 
-Skriv usecase for hver bruger
+## Dokumentation
+Hvis man bliver i tvivl om hvad der er af arbejdsopgaver / rettigheder i et system arbejdes videre og beskrives for hvorfor valget var taget. Det vil sige alle de valg og fravalg gruppen tager skal være veldokumenteret så det kan bruges senere hen. Der vil blive lavet et word dokument, som der kan beskrives de forskellige valg i. Det kommer også til at ligge på drive. 
 
-Få rettighedssystemet op og kører først, derefter kan man bygge modulerne der passer til. 
 
-Print usecase ud så man hele tiden kan se dem. Det er okay at tilføje punkter til dem løbende hvis man møder nye udfordringer. 
+## Skriv usecase for hver bruger - 
+Det er ikke overskueligt at have for mange aktører i et use case, derfor er det en god ide at skrive ud. gruppen var enig i denne iaktagelse og det blev derfor valgt at de allesammen skulle skrives ud til at indeholde en aktør hver. Derudover blev gruppen enig om at alle usecases skal printes således at der ikke skal ledes efter dem hvis man bliver tvivl om noget. Gruppen har fuld forståelse for at usecases ikke er færdige men er et midlertidigt udkast. Kommer der ændringer bliver der taget højde for det og de nye usecases følger samme procedure som de gamle.
 
-Definer brugen så han får rettigheder - Brugeren er hooket op på en afdeling som også har nogle rettigheder - 
+
+
 
 
 
@@ -86,6 +87,8 @@ Use cases skal skrives ud
 Gantt Diagram 
 
 Problemstilligen skal begrænses
+
+Trello skrives ud
 
 
 
