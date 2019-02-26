@@ -5,7 +5,7 @@
 Ø22 - 508 - 1 9:15 - 16:00
 
 ### Dagsordenen:
-Dagsorden:
+
 
 Færdiggør og aflever projektforslag.
 
