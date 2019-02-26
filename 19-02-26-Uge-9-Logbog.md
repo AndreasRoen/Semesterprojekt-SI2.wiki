@@ -52,3 +52,4 @@ Læs inceptionsdokument, se om der er spørgsmål.
 Næste vejledningsmøde er den 12/3 klokken 9.15
 
 ### Aktiviteter frem til næste møde:
+Se på potentielle spørgsmål til EG.
