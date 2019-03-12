@@ -23,6 +23,10 @@ Skrive inceptionsdokumentet
 ## Referat
 Gruppen udarbejdede en problemformulering.
 
+Gruppen blev enige om at udvikle i inceptionsdokumentet istedet for at lave poster på nuværende tidspunkt. 
+
+Det  forventes at ALLE punkter er løst til Mandag d. 18/3 
+
 Fremgangsmåde
 
 Det forventes at der er lavet Buisness case (resume)
