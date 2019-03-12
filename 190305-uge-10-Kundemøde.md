@@ -12,6 +12,8 @@ Haris	Osmanovic - haosm16@student.sdu.dk
 
 Daniel	Faridi - dafar18@student.sdu.dk
 
+Andreas Malte	Røn - andrn12@student.sdu.dk
+
 
 
 ## Spørgsmål og svar fra kunden
