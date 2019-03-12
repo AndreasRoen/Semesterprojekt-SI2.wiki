@@ -13,4 +13,9 @@ Daniel	Faridi - dafar18@student.sdu.dk
 
 ## Dagsorden
 Udvikle en poster
+
 Koordinere poster session i næste uge
+
+Skrive inceptionsdokumentet
+
+
