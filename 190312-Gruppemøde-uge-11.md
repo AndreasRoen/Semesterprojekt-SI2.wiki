@@ -18,4 +18,8 @@ Koordinere poster session i næste uge
 
 Skrive inceptionsdokumentet
 
+## Referat
+Gruppen udarbejdede en problemformulering.
+
+
 
