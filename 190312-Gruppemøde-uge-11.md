@@ -23,5 +23,15 @@ Skrive inceptionsdokumentet
 ## Referat
 Gruppen udarbejdede en problemformulering.
 
+Fremgangsmåde
 
+Det forventes at der er lavet Buisness case (resume)
+
+Overordnet kravspecifikation
+
+Kritiske Risici
+
+metode i elaborationsfasen 
+
+Konklusion 
 
