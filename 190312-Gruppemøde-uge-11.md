@@ -1,0 +1,16 @@
+# Poster Forberedelse
+
+## Deltagere
+Malte Victor	Bukrinski - mabuk18@student.sdu.dk
+
+Leivan	Ravi - lerav10@student.sdu.dk
+
+Admir	Osmanovic - adosm10@student.sdu.dk
+
+Haris	Osmanovic - haosm16@student.sdu.dk
+
+Daniel	Faridi - dafar18@student.sdu.dk
+
+## Dagsorden
+Udvikle en poster
+Koordinere poster session i næste uge
