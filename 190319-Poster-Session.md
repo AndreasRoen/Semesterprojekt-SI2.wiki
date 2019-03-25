@@ -16,6 +16,11 @@ Andreas Malte	Røn - andrn12@student.sdu.dk
 
 ## Referat af kritikken på posteren 
 
+Der blev gjort opmærksom på at der manglede krav til opgaven. Der skal derfor udformes funktionelle og ikke funktionelle krav.
+
+Det virker rigtig ambitiøst hvis GDPR skal ind over.
+Overvej om der er to cases, eller om der skal laves en eller to  
+
 
 ## Til næste gang
 
