@@ -123,4 +123,15 @@ Skriv kundemøde spørgsmål
 
 HOW TO GIT
 
+## TeamRoller
+
+Scrummaster
+Malte 
+
+Product owner:
+Andreas
+
+Udviklingsteam: 
+Resten
+
 
