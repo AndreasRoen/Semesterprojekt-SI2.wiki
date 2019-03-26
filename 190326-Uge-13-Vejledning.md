@@ -15,7 +15,13 @@ Daniel	Faridi - dafar18@student.sdu.dk
 
 ## Dagsorden
 
+Inceptionsfasen, hvad har vi taget med derfra
 
+Scrum og UP
+
+Fremgangsmåde i elaborationsfasen
+
+Hvordan forventer vejleder at arbejdet med scrum fungere
 
 
 
@@ -77,4 +83,44 @@ Det er aldrig udviklingsteamet der har lavet fejl, hvis det bliver opgavet her. 
 retroperspektiv: 
 her snakker man om hvordan sprintet har været. Det er en gennemgang af arbejdet i det sidste sprint. det er her man kan lave nye procedurer som kan være med til  at gøre arbejdsgangen nemmere for alle. 
 
+## Vejledningsmøde
+
+Scrum bots - en eller anden tager den rolle. 
+
+Med så korte sprints er det ikke sikkert at man kan nå igennem alle rollerne allesammen
+
+Brug værktøjet allerede nu, ud fra scrum - Det er der nogle roller som kan varetage 
+
+Lav lynhurtigt de retningslinjer som der skal laves, hvordan gør man det helt praktisk 
+
+Kan man sammensætte et sprint allerede nu
+
+Sørg for at del opgaverne ud så man når mest muligt 
+
+lav en punktopstilling i trello der beskriver opgaverne
+
+lav et sprintmål allerede nu
+
+Det er ikke kun det udviklingsmæssige der skal stå i productbacklog. Det er også alt det andet (undersøgelser osv). 
+
+Alle skal være med til kundemødet (Henrik undersøger om det er mulighed for at sende representanter istedet for at møde allesammen). 
+
+Man må gerne begynde at kode nu, men på det generelle plan. Der skal laves domænemodeller så det er godt at have noget man kan teste i. 
+
+
+
 ## Til næste gang
+
+TODO: 
+
+Når der laves klasser skal der tilføjes en klasse diagram.
+
+3 lags arkitektur 
+
+krav til projektets struktur
+
+Skriv kundemøde spørgsmål  
+
+HOW TO GIT
+
+
